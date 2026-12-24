@@ -1,21 +1,18 @@
 # -*- mode: python ; coding: utf-8 -*-
+import os
+
+datas = [
+    ('icons', 'icons'),
+    ('sounds', 'sounds'),
+]
+if os.path.isfile('Hallelujah.mp3'):
+    datas.append(('Hallelujah.mp3', '.'))
 
 a = Analysis(
-    ['pomodoro_exe.pyw'],
-    pathex=[
-        SPECPATH,
-        r'C:\Dropbox\Python',
-        r'C:\Dropbox\Python\utils',
-        r'C:\Dropbox\Python\utils\classes',
-    ],
+    ['pomodoro.pyw'],
+    pathex=[SPECPATH],
     binaries=[],
-    datas=[
-        ('icons', 'icons'),
-        ('ongoing_icons', 'ongoing_icons'),
-        ('type_icons', 'type_icons'),
-        ('sounds', 'sounds'),
-        ('Hallelujah.mp3', '.'),
-    ],
+    datas=datas,
     hiddenimports=[
         'mode',
         'pomodoro_engine',

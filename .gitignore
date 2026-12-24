@@ -1,7 +1,8 @@
 __pycache__/
 *.pyc
 build/
-dist/
+dist/*
+!dist/PomodoroSetup.exe
 pomodoro_local.pyw
 background.png
 Hallelujah.mp3
