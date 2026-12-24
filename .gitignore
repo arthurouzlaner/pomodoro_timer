@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+build/
+dist/
+pomodoro_local.pyw
+background.png
+Hallelujah.mp3
+ongoing_icons/
+type_icons/
